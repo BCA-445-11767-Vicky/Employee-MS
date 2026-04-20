@@ -184,7 +184,11 @@ BCA Student | Full-Stack Developer
 
 ---
 
-<img width="1919" height="899" alt="Screenshot 2026-02-01 234134" src="https://github.com/user-attachments/assets/dce548dd-2ac9-4235-bef7-109ca4db6ee2" />
-<img width="1919" height="901" alt="Screenshot 2026-02-01 234009" src="https://github.com/user-attachments/assets/ed032f5e-6922-48f7-b617-95caa50be892" />
-<img width="1917" height="896" alt="Screenshot 2026-02-01 233903" src="https://github.com/user-attachments/assets/edeb395a-4162-4725-a312-9097a6b29c8c" />
-<img width="1919" height="907" alt="Screenshot 2026-02-01 233830" src="https://github.com/user-attachments/assets/808c03e1-efbf-497a-843d-5d1358f3ccd1" />
+<img width="1920" height="1020" alt="Screenshot 2026-04-06 221931" src="https://github.com/user-attachments/assets/29f10051-83ff-46a4-8ab0-f58bb8345d01" />
+<img width="1920" height="1020" alt="Screenshot 2026-04-06 221921" src="https://github.com/user-attachments/assets/73b639fd-eb81-42eb-a971-a8ad38e6daa9" />
+<img width="1920" height="1020" alt="Screenshot 2026-04-06 221908" src="https://github.com/user-attachments/assets/cecb4498-0a0b-41c4-bb98-75a54a6e57a4" />
+<img width="1920" height="1020" alt="Screenshot 2026-04-06 221855" src="https://github.com/user-attachments/assets/ec4f3699-e210-4b06-a165-1d2f8afca3e5" />
+<img width="1920" height="1020" alt="Screenshot 2026-04-06 221838" src="https://github.com/user-attachments/assets/871f9f21-73f1-4a22-9611-89f3f22f2a4b" />
+<img width="1920" height="1020" alt="Screenshot 2026-04-06 221825" src="https://github.com/user-attachments/assets/824495ca-ca18-4693-89f8-70b55cc51ba8" />
+<img width="1920" height="1020" alt="Screenshot 2026-04-06 221802" src="https://github.com/user-attachments/assets/21a72a57-d5da-46cc-9560-ce6b735a613c" />
+<img width="1920" height="1020" alt="Screenshot 2026-04-06 221732" src="https://github.com/user-attachments/assets/39bfba9b-3dc4-4320-80d4-5277a6c25bb8" />
